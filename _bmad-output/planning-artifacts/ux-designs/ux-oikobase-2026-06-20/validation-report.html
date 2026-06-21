@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>UX Design Validation: OikoBase (re-validation)</title>
+<style>
+  :root {
+    --bg: #fafaf9; --surface: #ffffff; --border: #e7e5e4; --text: #1c1917; --muted: #78716c;
+    --verdict-strong: #16a34a; --verdict-adequate: #65a30d; --verdict-thin: #d97706; --verdict-broken: #dc2626;
+    --sev-low: #64748b; --sev-medium: #ca8a04; --sev-high: #ea580c; --sev-critical: #dc2626;
+  }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.6; font-size: 15px; margin: 0; }
+  .container { max-width: 960px; margin: 0 auto; padding: 32px 24px 64px; }
+  header.report-header { display: flex; justify-content: space-between; padding-bottom: 16px; border-bottom: 1px solid var(--border); margin-bottom: 24px; }
+  .title h1 { margin: 0; font-size: 22px; font-weight: 600; }
+  .title .subtitle { color: var(--muted); font-size: 13px; margin-top: 4px; font-family: ui-monospace, Menlo, monospace; }
+  .badge-run { font-size: 11px; background: #dbeafe; color: #1d4ed8; padding: 4px 10px; border-radius: 999px; font-weight: 600; white-space: nowrap; }
+  .synthesis { background: var(--surface); border: 1px solid var(--border); border-left: 3px solid var(--verdict-strong); border-radius: 8px; padding: 18px 22px; margin-bottom: 24px; }
+  .synthesis p { margin: 0 0 10px; }
+  .cleared-box { background: #f0fdf4; border: 1px solid #bbf7d0; border-radius: 8px; padding: 16px 20px; margin-bottom: 24px; }
+  .cleared-box h3 { margin: 0 0 12px; font-size: 14px; color: #15803d; }
+  .cleared-box table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  .cleared-box th, .cleared-box td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #bbf7d0; }
+  .cleared-box th { color: var(--muted); font-weight: 500; font-size: 12px; text-transform: uppercase; }
+  .status-cleared { color: #15803d; font-weight: 600; }
+  .dimension-summary { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 24px; }
+  .dim-card { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
+  .dim-card .dim-name { font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .dim-card .dim-verdict { font-size: 14px; font-weight: 600; }
+  .handoff { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 18px 22px; margin-top: 24px; }
+  .handoff h3 { margin: 0 0 8px; font-size: 16px; }
+  .handoff p { margin: 0; font-size: 14.5px; }
+  .handoff code { font-family: ui-monospace, Menlo, monospace; font-size: 13px; background: #f5f5f4; padding: 2px 6px; border-radius: 4px; }
+  .severity-counts { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+  .sev-chip { background: var(--surface); border: 1px solid var(--border); border-radius: 8px; padding: 10px 16px; font-size: 14px; }
+  .sev-chip strong { font-size: 20px; display: block; }
+  .sev-chip.critical strong { color: var(--sev-critical); }
+  .sev-chip.high strong { color: var(--sev-high); }
+  .sev-chip.medium strong { color: var(--sev-medium); }
+  .sev-chip.low strong { color: var(--sev-low); }
+  footer.report-footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid var(--border); font-size: 12px; color: var(--muted); font-family: ui-monospace, Menlo, monospace; }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header class="report-header">
+      <div class="title">
+        <h1>OikoBase — UX Design Validation Report</h1>
+        <div class="subtitle">ux-designs/ux-oikobase-2026-06-20/ · re-validation</div>
+      </div>
+      <span class="badge-run">Post-Update · D-012–D-015</span>
+    </header>
+
+    <div class="synthesis">
+      <p><strong>All four prior high-severity findings are cleared.</strong> The spine pair is ready for architecture handoff. Hero flows, PlanGuard/branding/keypad contracts, and token cross-refs are committed in both spines.</p>
+      <p>Remaining findings: <strong>0 critical · 0 high · 8 medium · 7 low</strong> — defer to architecture NFRs or story-dev; they do not block UX phase close.</p>
+    </div>
+
+    <div class="cleared-box">
+      <h3>Prior high-severity — all cleared</h3>
+      <table>
+        <thead><tr><th>Finding</th><th>Resolution</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Broken spacing token refs</td><td><code>{spacing.gutter-desktop}</code> in DESIGN.md §Layout &amp; Spacing</td><td class="status-cleared">Cleared</td></tr>
+          <tr><td>PlanGuard missing visual tokens</td><td><code>{components.plan-guard-modal}</code> in DESIGN + EXPERIENCE</td><td class="status-cleared">Cleared</td></tr>
+          <tr><td>Tenant branding contrast unverified</td><td><code>{components.church-branding-preview}</code> + save blocked on AA fail</td><td class="status-cleared">Cleared</td></tr>
+          <tr><td>Giving keypad a11y gap</td><td>Keyboard, aria-live, focus ring in Interaction Primitives</td><td class="status-cleared">Cleared</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="severity-counts">
+      <div class="sev-chip critical"><strong>0</strong>Critical</div>
+      <div class="sev-chip high"><strong>0</strong>High</div>
+      <div class="sev-chip medium"><strong>8</strong>Medium</div>
+      <div class="sev-chip low"><strong>7</strong>Low</div>
+    </div>
+
+    <div class="dimension-summary">
+      <div class="dim-card"><div class="dim-name">Flow coverage</div><div class="dim-verdict" style="color:var(--verdict-strong)">Strong</div></div>
+      <div class="dim-card"><div class="dim-name">Token completeness</div><div class="dim-verdict" style="color:var(--verdict-adequate)">Adequate</div></div>
+      <div class="dim-card"><div class="dim-name">Component coverage</div><div class="dim-verdict" style="color:var(--verdict-adequate)">Adequate</div></div>
+      <div class="dim-card"><div class="dim-name">State coverage</div><div class="dim-verdict" style="color:var(--verdict-adequate)">Adequate</div></div>
+      <div class="dim-card"><div class="dim-name">Visual reference coverage</div><div class="dim-verdict" style="color:var(--verdict-thin)">Thin</div></div>
+      <div class="dim-card"><div class="dim-name">Bloat &amp; overspecification</div><div class="dim-verdict" style="color:var(--verdict-adequate)">Adequate</div></div>
+      <div class="dim-card"><div class="dim-name">Inheritance discipline</div><div class="dim-verdict" style="color:var(--verdict-adequate)">Adequate</div></div>
+      <div class="dim-card"><div class="dim-name">Shape fit</div><div class="dim-verdict" style="color:var(--verdict-strong)">Strong</div></div>
+    </div>
+
+    <div class="handoff">
+      <h3>UX phase close — approved</h3>
+      <p>Both spines remain <code>status: final</code>. Open Questions OQ-1–OQ-5 logged as non-blockers. Next step: <code>/bmad-create-architecture</code> using this folder as primary UX input.</p>
+    </div>
+
+    <footer class="report-footer">
+      <span>Rubric: review-rubric.md</span> ·
+      <span>Accessibility: review-accessibility.md</span> ·
+      <span>Generated: 2026-06-20T23:30:00Z</span>
+    </footer>
+  </div>
+</body>
+</html>

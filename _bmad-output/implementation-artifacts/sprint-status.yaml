@@ -1,0 +1,158 @@
+﻿# generated: 2026-06-21
+# last_updated: 2026-06-21
+# project: oikobase
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: {project-root}/_bmad-output/implementation-artifacts
+# scope_decisions: {project-root}/_bmad-output/planning-artifacts/scope-decisions-2026-06-21.md
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status: backlog | in-progress | done
+# Story Status: backlog | ready-for-dev | in-progress | review | done
+# Retrospective Status: optional | done
+
+# SPRINT SEQUENCING (Epic 12 — D-3):
+# Phase 3 Mobile: 12.1-12.4 before denomination HQ work
+# Phase 5 Denomination: 12.5-12.10 after Epic 11 complete
+
+generated: 2026-06-21
+last_updated: 2026-06-21
+project: oikobase
+project_key: NOKEY
+tracking_system: file-system
+story_location: _bmad-output/implementation-artifacts
+
+development_status:
+  epic-1: backlog
+  1-1-monorepo-scaffold-and-development-environment: backlog
+  1-2-tenant-core-schema-with-rls-isolation: backlog
+  1-3-jwt-authentication-and-rbac-foundation: backlog
+  1-4-self-serve-church-sign-up-and-tenant-provisioning: backlog
+  1-5-church-branding-and-integration-settings: backlog
+  1-6-custom-fields-and-feature-flag-configuration: backlog
+  1-7-two-factor-authentication-for-privileged-roles: backlog
+  1-8-audit-logging-and-planguard-enforcement: backlog
+  1-9-csv-import-with-column-mapping: backlog
+  1-10-duplicate-detection-merge-and-historical-import: backlog
+  1-11-onboarding-wizard-with-31-minute-goal: backlog
+  1-12-platform-operator-console-and-impersonation: backlog
+  epic-1-retrospective: optional
+  epic-2: backlog
+  2-1-person-profile-crud-and-activity-timeline: backlog
+  2-2-configurable-lifecycle-stages: backlog
+  2-3-household-linking: backlog
+  2-4-member-directory-and-role-gated-export: backlog
+  2-5-membership-application-workflow: backlog
+  2-6-member-self-service-portal: backlog
+  2-7-engagement-scoring-opt-in: backlog
+  2-8-referral-tracking-and-recognition: backlog
+  2-9-alumni-and-former-member-management: backlog
+  2-10-birthday-and-anniversary-automation: backlog
+  epic-2-retrospective: optional
+  epic-3: backlog
+  3-1-service-occurrences-and-admin-attendance-capture: backlog
+  3-2-headcount-batch-entry: backlog
+  3-3-member-qr-codes-and-scan-check-in: backlog
+  3-4-visitor-registration-and-conversion-tracking: backlog
+  3-5-attendance-dashboard-and-drop-off-alerts: backlog
+  3-6-offline-sms-check-in: backlog
+  3-7-pastoral-appointment-attendance: backlog
+  epic-3-retrospective: optional
+  epic-4: backlog
+  4-1-payment-gateway-configuration-and-paystack-adapter: backlog
+  4-2-funds-pledges-and-welfare-designations: backlog
+  4-3-digital-donation-flow-and-webhook-pipeline: backlog
+  4-4-public-and-portal-giving-experience: backlog
+  4-5-donor-records-and-annual-statements: backlog
+  4-6-payment-reconciliation-views: backlog
+  4-7-physical-offering-dual-entry-workflow: backlog
+  4-8-financial-dashboard-and-expense-tracking: backlog
+  4-9-financial-role-separation-and-dual-approval: backlog
+  4-10-multi-currency-display: backlog
+  4-11-budget-planning-and-approval-workflow: backlog
+  4-12-bank-reconciliation: backlog
+  4-13-petty-cash-management: backlog
+  4-14-capital-campaign-management: backlog
+  4-15-financial-audit-export-package: backlog
+  4-16-ussd-and-mobile-money-routing: backlog
+  epic-4-retrospective: optional
+  epic-5: backlog
+  5-1-event-creation-and-public-calendar: backlog
+  5-2-rsvp-and-capacity-management: backlog
+  5-3-custom-registration-form-builder: backlog
+  5-4-paid-event-registration: backlog
+  5-5-event-attendance-reconciliation: backlog
+  5-6-event-announcements-to-registrants: backlog
+  5-7-sermon-archive: backlog
+  epic-5-retrospective: optional
+  epic-6: backlog
+  6-1-group-creation-and-roster-management: backlog
+  6-2-zonal-hierarchy-cell-zone-district: backlog
+  6-3-group-meeting-attendance: backlog
+  6-4-group-messaging-with-permission-limits: backlog
+  6-5-cell-leader-web-tools: backlog
+  6-6-leader-performance-metrics: backlog
+  6-7-department-groups: backlog
+  epic-6-retrospective: optional
+  epic-7: backlog
+  7-1-platform-email-sending-resend: backlog
+  7-2-pluggable-sms-provider-africas-talking: backlog
+  7-3-campaign-and-segment-messaging: backlog
+  7-4-push-notifications: backlog
+  7-5-prayer-request-queue: backlog
+  7-6-digital-weekly-bulletin: backlog
+  7-7-polls-and-surveys: backlog
+  7-8-anonymous-feedback-and-safeguarding-escalation: backlog
+  7-9-whatsapp-business-integration-phase-2: backlog
+  7-10-telegram-bot-integration-phase-2: backlog
+  epic-7-retrospective: optional
+  epic-8: backlog
+  8-1-visitor-assimilation-pipeline: backlog
+  8-2-pastoral-care-assignments-and-follow-up-tasks: backlog
+  8-3-attendance-based-pastoral-alerts: backlog
+  8-4-welfare-case-management: backlog
+  8-5-marriage-counselling-tracking: backlog
+  8-6-bereavement-support-workflow: backlog
+  8-7-welfare-fund-separation-in-reports: backlog
+  epic-8-retrospective: optional
+  epic-9: backlog
+  9-1-volunteer-profile-and-skills: backlog
+  9-2-rota-scheduling-and-reminders: backlog
+  9-3-volunteer-shift-check-in-and-hours-tracking: backlog
+  9-4-background-check-initiation: backlog
+  9-5-background-check-expiry-and-childrens-ministry-blocking: backlog
+  9-6-volunteer-rota-event-integration: backlog
+  epic-9-retrospective: optional
+  epic-10: backlog
+  10-1-guardian-check-in-and-check-out: backlog
+  10-2-age-based-room-assignment: backlog
+  10-3-teacher-child-ratio-enforcement: backlog
+  10-4-digital-parental-consent: backlog
+  10-5-child-medical-records-and-allergy-alerts: backlog
+  10-6-incident-reporting: backlog
+  10-7-youth-transition-bridge: backlog
+  10-8-camp-and-retreat-safeguarding: backlog
+  epic-10-retrospective: optional
+  epic-11: backlog
+  11-1-standard-module-dashboards: backlog
+  11-2-custom-report-builder: backlog
+  11-3-year-on-year-growth-analytics: backlog
+  11-4-retention-and-churn-analysis: backlog
+  11-5-tithe-compliance-report-opt-in: backlog
+  11-6-giving-capacity-scoring-anonymized: backlog
+  11-7-referral-and-engagement-distribution-reports: backlog
+  epic-11-retrospective: optional
+  epic-12: backlog
+  12-1-member-mobile-app-shell-and-authentication: backlog
+  12-2-mobile-offline-sync-queue: backlog
+  12-3-mobile-give-check-in-and-rsvp-flows: backlog
+  12-4-cell-leader-mobile-tools: backlog
+  12-5-branch-tenant-provisioning: backlog
+  12-6-denomination-dashboard-and-branch-drill-down: backlog
+  12-7-cross-branch-member-transfer: backlog
+  12-8-branch-data-isolation-enforcement: backlog
+  12-9-consolidated-financial-reporting-and-enterprise-sso: backlog
+  12-10-multi-region-data-residency-phase-5: backlog
+  epic-12-retrospective: optional
+
